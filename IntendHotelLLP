@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="INTEND HOTELS LLP - Hospitality Solutions for Independent Hotels and Chain Properties">
+    <title>Intend Hotels LLP</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; line-height: 1.6; background-color: #f8f8f8; color: #333; }
+        header { background-color: #000; padding: 10px; text-align: center; }
+        header img { max-width: 300px; height: auto; }
+        main { padding: 20px; max-width: 900px; margin: auto; background: white; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h1, h2, h3 { color: #b30000; }
+        section { margin-bottom: 30px; }
+        footer { background: #000; color: white; text-align: center; padding: 15px; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="Intend Logo.jpeg" alt="Intend Hotels LLP Logo">
+    </header>
+    <main>
+        <section>
+            <h1>About Us</h1>
+            <p>We are Intend Hotels, a Hospitality Solutions company formed by hoteliers for hotels with an intention of aiding independent hotels and starting up chain properties to counter prevailing challenges in today’s Hospitality Industry. Our combined experience of three decades, across various International and Regional Brands and multiple markets, enables us to understand market dynamics, counter industry challenges, and identify hidden revenue potential to convert Hotels into Successful Hotels.</p>
+        </section>
+        <section>
+            <h2>Contact Information</h2>
+            <p>Email: <a href="mailto:abhishek.shah@intendhotels.com">abhishek.shah@intendhotels.com</a></p>
+            <p>Phone: +91 87803 76218</p>
+            <p>Address: 1219, 1220 Shilp Epitome, Rajpath Rangoli Road, Ahmedabad - 380054</p>
+            <p>GST Number: 24AAHFI7538Q1ZP</p>
+        </section>
+        <section>
+            <h2>Terms and Conditions</h2>
+            <ol>
+                <li>We work hard to ensure your bookings are confirmed and as promised, but all services are subject to availability.</li>
+                <li>Our prices are fair and transparent, but may change if airlines, hotels, or currency rates change.</li>
+                <li>Please share accurate travel details so we can serve you better and avoid any booking issues.</li>
+                <li>If you need to cancel, we’ll follow the refund rules of our partner airlines, hotels, or tour providers, and guide you through the process.</li>
+                <li>While we do our best to keep your journey smooth, some situations like weather or government rules are beyond our control.</li>
+                <li>Booking with us means you trust us to take care of your travel plans with honesty and care — and we’re grateful for that trust.</li>
+            </ol>
+            <p>We operate in full compliance with all applicable laws, regulations, and industry standards governing travel services.</p>
+        </section>
+        <section>
+            <h2>Privacy Policy</h2>
+            <ol>
+                <li>We value your trust and are committed to protecting your personal information.</li>
+                <li>Your details are collected only to process bookings, provide services, and improve your travel experience.</li>
+                <li>We never sell or share your data with third parties, except trusted partners like airlines or hotels to complete your booking.</li>
+                <li>All transactions and personal data are stored securely using industry-standard protection.</li>
+                <li>You can contact us anytime to update or request removal of your information.</li>
+                <li>By using our services, you agree to this privacy policy and our safe data practices.</li>
+            </ol>
+        </section>
+        <section>
+            <h2>Refund and Cancellation Policy</h2>
+            <ol>
+                <li>We understand plans can change, and we’re here to help you adjust your bookings whenever possible.</li>
+                <li>Cancellation requests must be made in writing or through our official contact channels.</li>
+                <li>Refunds are processed as per the rules of airlines, hotels, or other service providers involved in your booking.</li>
+                <li>Some bookings may be non-refundable or have specific cancellation charges, which will be informed before confirmation.</li>
+                <li>Refund timelines depend on our partners but usually take 7–14 working days after approval.</li>
+                <li>We strive to make every cancellation or change smooth, transparent, and hassle-free for you.</li>
+            </ol>
+        </section>
+        <section>
+            <h2>Pricing Details</h2>
+            <p>Our prices are updated in real time and may vary based on demand, season, currency rates, and availability from our travel partners.</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 INTEND HOTELS LLP. All rights reserved.</p>
+    </footer>
+</body>
+</html>
